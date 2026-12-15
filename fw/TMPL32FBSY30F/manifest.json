@@ -1,11 +1,11 @@
 {
   "template": "TMPL32FBSY30F",
-  "version": "1.7.5",
-  "built": "2026-12-12 20:51",
+  "version": "1.7.7",
+  "built": "2026-12-16 02:02",
   "parts": [
-    {"file": "1.7.5/bootloader.bin", "address": 4096,  "size": 18992, "md5": "33cdbb00ef06d04b5973d759f6473e06"},
-    {"file": "1.7.5/partitions.bin", "address": 32768, "size": 3072, "md5": "a039c66cd3488176037b616b7595fe72"},
-    {"file": "1.7.5/boot_app0.bin",  "address": 57344, "size": 8192,  "md5": "e6327541e2dc394ca2c3b3280ac0f39f"},
-    {"file": "1.7.5/app.bin",        "address": 65536, "size": 1235120,        "md5": "84fb39d2d7b3f2572c0b44a8ecc9b127"}
+    {"file": "1.7.7/bootloader.bin", "address": 4096,  "size": 18992, "md5": "33cdbb00ef06d04b5973d759f6473e06"},
+    {"file": "1.7.7/partitions.bin", "address": 32768, "size": 3072, "md5": "a039c66cd3488176037b616b7595fe72"},
+    {"file": "1.7.7/boot_app0.bin",  "address": 57344, "size": 8192,  "md5": "e6327541e2dc394ca2c3b3280ac0f39f"},
+    {"file": "1.7.7/app.bin",        "address": 65536, "size": 1236240,        "md5": "c8cfd9dd1da6d1e5364e373d804fb0a7"}
   ]
 }

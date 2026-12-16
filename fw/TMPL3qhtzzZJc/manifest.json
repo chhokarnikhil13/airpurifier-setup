@@ -1,11 +1,11 @@
 {
   "template": "TMPL3qhtzzZJc",
-  "version": "1.7.8",
-  "built": "2026-12-16 14:13",
+  "version": "1.7.9",
+  "built": "2026-12-16 18:39",
   "parts": [
-    {"file": "1.7.8/bootloader.bin", "address": 4096,  "size": 18992, "md5": "33cdbb00ef06d04b5973d759f6473e06"},
-    {"file": "1.7.8/partitions.bin", "address": 32768, "size": 3072, "md5": "a039c66cd3488176037b616b7595fe72"},
-    {"file": "1.7.8/boot_app0.bin",  "address": 57344, "size": 8192,  "md5": "e6327541e2dc394ca2c3b3280ac0f39f"},
-    {"file": "1.7.8/app.bin",        "address": 65536, "size": 1242896,        "md5": "15c457d9692bde4cd717d39230fda784"}
+    {"file": "1.7.9/bootloader.bin", "address": 4096,  "size": 18992, "md5": "33cdbb00ef06d04b5973d759f6473e06"},
+    {"file": "1.7.9/partitions.bin", "address": 32768, "size": 3072, "md5": "a039c66cd3488176037b616b7595fe72"},
+    {"file": "1.7.9/boot_app0.bin",  "address": 57344, "size": 8192,  "md5": "e6327541e2dc394ca2c3b3280ac0f39f"},
+    {"file": "1.7.9/app.bin",        "address": 65536, "size": 1245856,        "md5": "ef88ea576a56523d7b495a46d40b5306"}
   ]
 }
